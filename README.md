@@ -370,5 +370,5 @@ Turismo y Micro.
 
 ## Licencia
 
-Software propietario. Copyright © 2026 Mauro Hernández — PulsarMoon. Todos los
-derechos reservados. Ver [LICENSE](LICENSE).
+Código abierto bajo licencia MIT. Copyright © 2026 Mauro Hernández. Ver
+[LICENSE](LICENSE).
